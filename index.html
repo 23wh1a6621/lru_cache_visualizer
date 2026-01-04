@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LRU Cache – Timeline View</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <h1>LRU Cache – Timeline Visualization</h1>
+
+    <div class="controls">
+        <input id="capacity" type="number" placeholder="Capacity">
+        <button onclick="setCapacity()">SET</button>
+
+        <input id="key" type="number" placeholder="Key">
+        <input id="value" type="number" placeholder="Value">
+
+        <button onclick="put()">PUT</button>
+        <button onclick="get()">GET</button>
+        <button onclick="reset()">RESET</button>
+    </div>
+
+    <div class="status" id="status">Set cache capacity</div>
+
+    <div class="stats">
+        <span>Hits: <b id="hits">0</b></span>
+        <span>Misses: <b id="misses">0</b></span>
+        <span>Capacity: <b id="cap">0</b></span>
+    </div>
+
+    <div class="timeline">
+        <span class="label left">LRU</span>
+        <div class="cache" id="cache"></div>
+        <span class="label right">MRU</span>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

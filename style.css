@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    font-family: 'Segoe UI', sans-serif;
+    color: #e5e7eb;
+}
+
+.app {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    width: 120px;
+}
+
+button {
+    padding: 10px 18px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: #38bdf8;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.status {
+    margin: 20px;
+    font-family: monospace;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.timeline {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.label {
+    font-weight: bold;
+    opacity: 0.8;
+}
+
+.cache {
+    display: flex;
+    gap: 14px;
+    padding: 15px;
+    border: 2px dashed #38bdf8;
+    border-radius: 20px;
+    min-height: 90px;
+}
+
+.node {
+    min-width: 80px;
+    padding: 15px;
+    background: #020617;
+    border-radius: 14px;
+    box-shadow: 0 0 10px rgba(56,189,248,0.4);
+    animation: pop 0.25s ease;
+}
+
+.node.active {
+    background: #22c55e;
+    color: #020617;
+}
+
+@keyframes pop {
+    from { transform: scale(0.85); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
